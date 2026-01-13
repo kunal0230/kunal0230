@@ -1,82 +1,29 @@
-# Hi there, I'm Kunal Chaugule! 👋
+<!-- =========================================================
+   KUNAL CHAUGULE — GITHUB PROFILE README
+   Computational Imaging • Computer Vision • Real-Time Graphics
+========================================================= -->
 
-🎓 **4th Year Data Science Engineering Student at Mumbai University**  
-💻 **Junior Machine Learning Engineer | 
-🏆 **Smart India Hackathon 2023 Champion**  
+<!-- ===================== HERO SECTION ===================== -->
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Kunal%20Chaugule&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Computational%20Imaging%20•%20Computer%20Vision%20•%20Real-Time%20Graphics&descAlignY=58" />
+</p>
 
-## 🌟 About Me
-
-Hi, I’m Kunal Chaugule! I’m passionate about solving complex problems through data-driven approaches and applying machine learning techniques to tackle real-world challenges. I’ve had the privilege of leading teams, managing projects, and contributing to innovative solutions like FITLIFE, which won the Smart India Hackathon 2023.
-
-I’m always eager to explore new research opportunities and collaborate with diverse teams to drive innovation in Machine Learning and Computer Vision.
-
----
-
-## 🚀 Skills & Tools
-
-| **Programming Languages**  | **Libraries & Frameworks**       | **Tools & Platforms**      | **Domains**              |
-|-----------------------------|----------------------------------|----------------------------|--------------------------|
-| Python                      | OpenCV, TensorFlow, PyTorch     | Git                        | Machine Learning         |
-| Java                        | Keras, Scikit-image, Matplotlib | AWS (Basic)                | Computer Vision          |
-| SQL                         | NumPy, Pandas                   | Tableau                    | Image Processing         |
-| MATLAB                      |                                 |                            | Data Science             |
-
-
-
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=900&color=5DA9E9&center=true&vCenter=true&width=900&lines=Pixels+→+Geometry+→+Light+→+Interaction;Vision+is+reconstruction,+not+classification;Real-time+perception+under+constraints;Computer+Vision+|+Graphics+|+Signal+Processing" />
+</p>
 
 ---
 
-## 📈 GitHub Stats
+## 🧠 WHAT I BUILD (IN ONE DIAGRAM)
 
-![Kunal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kunal0230&show_icons=true&theme=radical)
-
----
-
-## 📫 Connect with Me
-
-- [LinkedIn](https://linkedin.com/in/kunal-chaugule)
-- [GitHub](https://github.com/kunal0230)
-- [Medium](https://medium.com/@kunalchaugule.2003)
-- [Website](https://www.kunalchaugule.com/)
-
----
-
-
-
-
-
-## 🌱 Current Projects
-
-- **Depth Perception**: Real-time depth estimation using monocular camera systems.
-- ## 🛠 Projects
-
-### [Virtual Piano - Interactive Music Application Using Computer Vision](https://www.youtube.com/shorts/ZdxvdxJ5CQM)
-- Created an interactive virtual piano using OpenCV and MediaPipe for hand movement detection and segmentation.
-- Enabled dynamic screen-based musical interaction.
-
-
-### [FITLIFE - Exercise Tracking and Guidance Web App](https://github.com/kunal0230/FITLIFE)
-- Developed a web app for pose estimation and exercise tracking using custom ML models.
-- Integrated advanced computer vision technologies for real-time human pose estimation and exercise monitoring.
-- **Achievement**: Won **Smart India Hackathon 2023**.
-
----
-
-### [Polyp Segmentation Using UNet 3+](https://github.com/kunal0230/Polyp-Segmentation-Using-UNet-3-with-TensorFlow)
-- Built a UNet 3+ model for polyp segmentation, achieving **92% IoU** and **90% Dice Coefficient**.
-- Preprocessed medical imaging datasets for deployment-ready diagnostic pipelines.
-
----
-
-### [Self-Driving Car Simulation Using Stereo ESP32-CAM](https://github.com/kunal0230/Self-Driving-Car-Simulation-Using-Stereo-ESP32-CAM)
-- Developed a stereo ESP32-CAM simulation for depth estimation.
-- Integrated machine learning-based navigation using TensorFlow and OpenCV.
-
----
-
-
----
-
-Feel free to fork or star my projects. Let’s connect and collaborate! 🚀
+```text
+📷 Images / Sensors
+        ↓
+📐 Geometry & Depth
+        ↓
+🌈 Light, Materials, Motion
+        ↓
+⚡ Real-Time Systems
+        ↓
+🧍 Human Interaction
