@@ -15,7 +15,7 @@
 
 ---
 
-## 🧠 WHAT I BUILD (IN ONE DIAGRAM)
+## 🧠 WHAT I BUILD
 
 ```text
 📷 Images / Sensors
