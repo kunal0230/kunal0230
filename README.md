@@ -15,15 +15,15 @@
 
 ---
 
-## 🧠 WHAT I BUILD
+##  WHAT I BUILD
 
 ```text
-📷 Images / Sensors
+Images / Sensors
         ↓
-📐 Geometry & Depth
+Geometry & Depth
         ↓
-🌈 Light, Materials, Motion
+Light, Materials, Motion
         ↓
-⚡ Real-Time Systems
+Real-Time Systems
         ↓
-🧍 Human Interaction
+Human Interaction
