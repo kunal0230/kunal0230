@@ -13,6 +13,10 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=900&color=5DA9E9&center=true&vCenter=true&width=900&lines=Pixels+→+Geometry+→+Light+→+Interaction;Vision+is+reconstruction,+not+classification;Real-time+perception+under+constraints;Computer+Vision+|+Graphics+|+Signal+Processing" />
 </p>
 
+>
+
+
+
 ---
 
 ##  WHAT I BUILD
@@ -27,3 +31,12 @@ Light, Materials, Motion
 Real-Time Systems
         ↓
 Human Interaction
+
+
+```
+
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kunal0230&label=Visitors&color=2c5364&style=for-the-badge" />
+</p
