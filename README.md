@@ -10,9 +10,7 @@
   <a href="mailto:kunalchaugule36@gmail.com"><img src="https://img.shields.io/badge/Email-kunalchaugule36%40gmail.com-c89f5c?style=flat-square" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
+---
 
 ### Publications
 
@@ -22,9 +20,7 @@
 | **2025** | [**Vision-Driven Virtual Piano: Monocular Hand Tracking, Dynamic Calibration, and Velocity-Based Note Triggering**](https://kunalchaugule.com/conferences/Vision_Driven_Virtual_Piano_Paper.pdf)<br /><sub>**K. Chaugule** et al.</sub> | *ICCSAS 2025* | `<10 ms` per-frame hand-landmark inference · velocity-mapped triggering |
 | **2025** | [**Stereo Vision with ESP32-CAM: Depth Estimation for Autonomous Driving Applications**](https://kunalchaugule.com/conferences/Stereo_Vision_ESP32_Paper.pdf)<br /><sub>**K. Chaugule** et al.</sub> | *ICSTEMSD 2025* | Dual synchronized ESP32-CAM · SGBM disparity at `10+ FPS` |
 
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
+---
 
 ### Selected Work
 
@@ -55,9 +51,7 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
+---
 
 ### Focus & Toolkit
 
@@ -66,9 +60,7 @@
 - **Libraries &amp; Runtime:** PyTorch · TensorFlow · OpenCV · MediaPipe · ONNX · Three.js · TFLite · CUDA · Apple MPS
 - **Outside the Lab:** Wildlife &amp; natural-light photography around the Western Ghats ([gallery →](https://kunalchaugule.com/#photography))
 
-<p align="center">
-  <img src="./divider.svg" width="100%" alt="" />
-</p>
+---
 
 <p align="center">
   <sub>Open to research internships, thesis collaborations, and applied CV / graphics projects.</sub><br /><br />
