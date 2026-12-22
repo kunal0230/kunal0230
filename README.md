@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./flight-dusk.svg" width="100%" alt="Kunal Chaugule — Computational Imaging, Computer Vision &amp; Real-Time Graphics" />
+  <img src="./flight-dusk-v2.svg" width="100%" alt="Kunal Chaugule — Computational Imaging, Computer Vision &amp; Real-Time Graphics" />
 </p>
 
 <p align="center">

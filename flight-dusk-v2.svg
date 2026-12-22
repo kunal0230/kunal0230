@@ -17,17 +17,11 @@
 <path fill="url(#sky)" d="M0 0H1000V182 C720 260 360 125 0 207Z"/>
 <circle cx="884" cy="85" r="58" fill="#ffedc3" opacity=".08"/>
 <circle cx="884" cy="85" r="45" fill="#ffe8b5"/>
-<g class="far" fill="#acd5de">
-  <use xlink:href="#swift" transform="translate(55 108) rotate(14) scale(.36)"/>
-  <use xlink:href="#swift" transform="translate(100 80) rotate(-11) scale(.63)"/>
-  <use xlink:href="#swift" transform="translate(150 61) rotate(10) scale(.33)"/>
-  <use xlink:href="#swift" transform="translate(185 45) rotate(-9) scale(.25)"/>
-</g>
 <g class="near" fill="#0c222d">
-  <use xlink:href="#swift" transform="translate(881 88) rotate(-13) scale(1.13)"/>
-  <use xlink:href="#swift" transform="translate(939 65) rotate(9) scale(.59)"/>
-  <use xlink:href="#swift" transform="translate(809 54) rotate(17) scale(.65)"/>
-  <use xlink:href="#swift" transform="translate(769 39) rotate(-8) scale(.34)"/>
+  <use xlink:href="#swift" transform="translate(882 86) rotate(-13) scale(.58)"/>
+  <use xlink:href="#swift" transform="translate(928 66) rotate(9) scale(.34)"/>
+  <use xlink:href="#swift" transform="translate(832 58) rotate(16) scale(.30)"/>
+  <use xlink:href="#swift" transform="translate(804 44) rotate(-8) scale(.20)"/>
 </g>
 <g text-anchor="middle" font-family="Arial, sans-serif">
   <text x="500" y="95" font-size="49" font-weight="700" fill="white">Kunal Chaugule</text>
