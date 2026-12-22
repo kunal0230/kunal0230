@@ -1,35 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 280" width="1000" height="280">
   <title>Kunal Chaugule — Computational Imaging, Computer Vision &amp; Real-Time Graphics</title>
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0.65">
-      <stop offset="0%" stop-color="#0b171d"/>
-      <stop offset="48%" stop-color="#142a32"/>
-      <stop offset="82%" stop-color="#214654"/>
-      <stop offset="100%" stop-color="#2e5964"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0.72">
+      <stop offset="0%" stop-color="#091318"/>
+      <stop offset="44%" stop-color="#112730"/>
+      <stop offset="76%" stop-color="#1f4552"/>
+      <stop offset="93%" stop-color="#355b60"/>
+      <stop offset="100%" stop-color="#4e6157"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#d49b57" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#68b9bf" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#68b9bf" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#ffecc2" stop-opacity="0.42"/>
-      <stop offset="45%" stop-color="#ffe6a8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#ffe6a8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#fff1cf" stop-opacity="0.52"/>
+      <stop offset="32%" stop-color="#ffd991" stop-opacity="0.2"/>
+      <stop offset="66%" stop-color="#7ec4c8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#68b9bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonDisc" cx="0.42" cy="0.38" r="0.62">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="72%" stop-color="#ffe7b5"/>
+      <stop offset="100%" stop-color="#ebd093"/>
     </radialGradient>
     <linearGradient id="ridgeFar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1d3c44" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#0f2329"/>
+      <stop offset="0%" stop-color="#22444d" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#10242b"/>
     </linearGradient>
     <linearGradient id="ridgeMid" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#12282f"/>
-      <stop offset="100%" stop-color="#0a181c"/>
+      <stop offset="0%" stop-color="#132a32"/>
+      <stop offset="100%" stop-color="#09171b"/>
     </linearGradient>
     <linearGradient id="ridgeNear" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0a1619"/>
-      <stop offset="100%" stop-color="#071012"/>
+      <stop offset="0%" stop-color="#091418"/>
+      <stop offset="100%" stop-color="#050c0e"/>
+    </linearGradient>
+    <linearGradient id="rimLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8bc7cc" stop-opacity="0.08"/>
+      <stop offset="62%" stop-color="#ffdca0" stop-opacity="0.35"/>
+      <stop offset="88%" stop-color="#ffe8b8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffd085" stop-opacity="0.2"/>
     </linearGradient>
     <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#7ab8bf" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#8bc7cc" stop-opacity="0.18"/>
-      <stop offset="70%" stop-color="#ffecc2" stop-opacity="0.14"/>
+      <stop offset="30%" stop-color="#8bc7cc" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#ffe6b5" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#7ab8bf" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9ad0d6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#cbe8ea" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#9ad0d6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="65%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#03080a" stop-opacity="0.46"/>
+    </radialGradient>
     <clipPath id="cardClip">
       <rect width="1000" height="280" rx="14" ry="14"/>
     </clipPath>
@@ -38,28 +65,46 @@
 
   <style>
     @keyframes soarNear { from { transform: translate(-8px, 4px); } to { transform: translate(9px, -5px); } }
-    @keyframes soarFar { from { transform: translate(7px, -3px); } to { transform: translate(-7px, 4px); } }
-    @keyframes mistDrift { from { transform: translateX(-24px); } to { transform: translateX(24px); } }
-    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
-    @keyframes pulseRing { 0%, 100% { opacity: 0.22; } 50% { opacity: 0.45; } }
+    @keyframes soarMid { from { transform: translate(6px, -3px); } to { transform: translate(-7px, 4px); } }
+    @keyframes soarFar { from { transform: translate(-5px, -2px); } to { transform: translate(6px, 3px); } }
+    @keyframes mistDrift { from { transform: translateX(-28px); } to { transform: translateX(28px); } }
+    @keyframes cloudDrift { from { transform: translateX(-40px); } to { transform: translateX(40px); } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.22; } 50% { opacity: 0.92; } }
+    @keyframes pulseRing { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.48; } }
+    @keyframes shoot {
+      0%, 82% { transform: translate(0, 0); opacity: 0; }
+      85% { opacity: 0.75; }
+      94% { transform: translate(110px, 40px); opacity: 0; }
+      100% { opacity: 0; }
+    }
     @media (prefers-reduced-motion: no-preference) {
       .near { animation: soarNear 4.6s ease-in-out infinite alternate; }
-      .mid { animation: soarFar 6.2s -2s ease-in-out infinite alternate; }
+      .mid { animation: soarMid 6.2s -2s ease-in-out infinite alternate; }
       .far { animation: soarFar 7.8s -4s ease-in-out infinite alternate-reverse; }
-      .mistLayer { animation: mistDrift 11s ease-in-out infinite alternate; }
-      .s1 { animation: twinkle 3.2s ease-in-out infinite; }
-      .s2 { animation: twinkle 4.4s -1.4s ease-in-out infinite; }
-      .s3 { animation: twinkle 3.8s -2.6s ease-in-out infinite; }
-      .reticle { animation: pulseRing 5s ease-in-out infinite; }
+      .mistLayer { animation: mistDrift 12s ease-in-out infinite alternate; }
+      .cloudLayer { animation: cloudDrift 18s ease-in-out infinite alternate; }
+      .s1 { animation: twinkle 3.1s ease-in-out infinite; }
+      .s2 { animation: twinkle 4.3s -1.4s ease-in-out infinite; }
+      .s3 { animation: twinkle 3.7s -2.5s ease-in-out infinite; }
+      .reticle { animation: pulseRing 5.2s ease-in-out infinite; }
+      .meteor { animation: shoot 9s ease-in infinite; }
     }
   </style>
 
   <g clip-path="url(#cardClip)">
-    <!-- Sky -->
+    <!-- Sky & subtle warm dusk glow -->
     <rect width="1000" height="280" fill="url(#sky)"/>
+    <rect x="0" y="90" width="1000" height="150" fill="url(#horizonGlow)"/>
 
-    <!-- Subtle optical coordinate hairlines -->
-    <g stroke="#9fd3d9" stroke-opacity="0.06" stroke-width="1">
+    <!-- Subtle drifting cloud wisps -->
+    <g class="cloudLayer">
+      <ellipse cx="260" cy="76" rx="180" ry="16" fill="url(#cloud)"/>
+      <ellipse cx="640" cy="118" rx="220" ry="14" fill="url(#cloud)"/>
+      <ellipse cx="420" cy="156" rx="190" ry="10" fill="url(#cloud)"/>
+    </g>
+
+    <!-- Delicate optical grid hairlines -->
+    <g stroke="#9fd3d9" stroke-opacity="0.055" stroke-width="1">
       <line x1="0" y1="68" x2="1000" y2="68"/>
       <line x1="0" y1="140" x2="1000" y2="140"/>
       <line x1="250" y1="0" x2="250" y2="280"/>
@@ -67,8 +112,8 @@
     </g>
 
     <!-- Stars -->
-    <g fill="#f2f6f0">
-      <circle class="s1" cx="72" cy="34" r="1.1"/>
+    <g fill="#f5f4ec">
+      <circle class="s1" cx="72" cy="34" r="1.2"/>
       <circle class="s2" cx="142" cy="22" r="0.9"/>
       <circle class="s3" cx="218" cy="56" r="1.2"/>
       <circle class="s1" cx="312" cy="28" r="0.8"/>
@@ -76,29 +121,39 @@
       <circle class="s3" cx="566" cy="24" r="0.9"/>
       <circle class="s1" cx="648" cy="46" r="1.1"/>
       <circle class="s2" cx="722" cy="22" r="0.8"/>
-      <circle class="s3" cx="954" cy="34" r="1.1"/>
+      <circle class="s3" cx="954" cy="34" r="1.2"/>
       <circle class="s1" cx="812" cy="18" r="0.9"/>
       <circle class="s2" cx="42" cy="86" r="0.8"/>
       <circle class="s3" cx="688" cy="96" r="0.8"/>
+      <circle class="s2" cx="284" cy="90" r="0.7"/>
+      <circle class="s1" cx="508" cy="32" r="0.75"/>
     </g>
 
-    <!-- Moon & warm halo -->
-    <circle cx="852" cy="88" r="118" fill="url(#moonGlow)"/>
-    <circle cx="852" cy="88" r="46" fill="#ffedc4"/>
-    <circle cx="852" cy="88" r="46" fill="none" stroke="#fff7df" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Quiet shooting star -->
+    <line class="meteor" x1="170" y1="24" x2="215" y2="40" stroke="#fff4d6" stroke-width="1.2" stroke-linecap="round" opacity="0"/>
 
-    <!-- Quiet foveated reticle around moon/lead bird (nod to gaze-adaptive rendering) -->
+    <!-- Moon, halo & subtle craters -->
+    <circle cx="852" cy="88" r="135" fill="url(#moonGlow)"/>
+    <circle cx="852" cy="88" r="46" fill="url(#moonDisc)"/>
+    <g fill="#dcc188" opacity="0.28">
+      <circle cx="838" cy="74" r="6"/>
+      <circle cx="865" cy="96" r="8"/>
+      <circle cx="844" cy="106" r="4"/>
+    </g>
+    <circle cx="852" cy="88" r="46" fill="none" stroke="#fff8e3" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Subtle foveated optical reticle -->
     <g class="reticle" fill="none" stroke="#d8eef0" stroke-width="0.9">
       <circle cx="852" cy="88" r="68" stroke-dasharray="3 5"/>
-      <circle cx="852" cy="88" r="96" stroke-opacity="0.55" stroke-dasharray="2 8"/>
-      <line x1="852" y1="12" x2="852" y2="26"/>
-      <line x1="852" y1="150" x2="852" y2="164"/>
-      <line x1="776" y1="88" x2="790" y2="88"/>
-      <line x1="914" y1="88" x2="928" y2="88"/>
+      <circle cx="852" cy="88" r="98" stroke-opacity="0.5" stroke-dasharray="2 8"/>
+      <line x1="852" y1="10" x2="852" y2="26"/>
+      <line x1="852" y1="150" x2="852" y2="166"/>
+      <line x1="774" y1="88" x2="790" y2="88"/>
+      <line x1="914" y1="88" x2="930" y2="88"/>
     </g>
 
     <!-- Far flock -->
-    <g class="far" fill="#a8d1da" opacity="0.68">
+    <g class="far" fill="#a8d1da" opacity="0.7">
       <use xlink:href="#swift" transform="translate(64 114) rotate(14) scale(.34)"/>
       <use xlink:href="#swift" transform="translate(114 82) rotate(-10) scale(.56)"/>
       <use xlink:href="#swift" transform="translate(168 62) rotate(11) scale(.31)"/>
@@ -106,24 +161,29 @@
     </g>
 
     <!-- Mid flock -->
-    <g class="mid" fill="#173842" opacity="0.72">
+    <g class="mid" fill="#173842" opacity="0.74">
       <use xlink:href="#swift" transform="translate(744 62) rotate(-10) scale(.34)"/>
       <use xlink:href="#swift" transform="translate(780 96) rotate(16) scale(.48)"/>
       <use xlink:href="#swift" transform="translate(932 54) rotate(8) scale(.46)"/>
     </g>
 
-    <!-- Layered Western Ghats mountain ridges -->
+    <!-- Layered Western Ghats mountain ridges with warm moonlight rim -->
     <path fill="url(#ridgeFar)" d="M0 198 Q110 156 235 182 T490 176 Q635 144 760 178 T1000 162 V280 H0 Z"/>
+    <path fill="none" stroke="url(#rimLight)" stroke-width="1.2" d="M0 198 Q110 156 235 182 T490 176 Q635 144 760 178 T1000 162"/>
     <path class="mistLayer" fill="url(#mist)" d="M-40 196 Q240 174 520 200 T1040 184 V232 H-40 Z"/>
     <path fill="url(#ridgeMid)" d="M0 222 Q155 188 300 212 T620 206 Q790 176 925 208 T1000 202 V280 H0 Z"/>
+    <path fill="none" stroke="url(#rimLight)" stroke-opacity="0.5" stroke-width="0.9" d="M0 222 Q155 188 300 212 T620 206 Q790 176 925 208 T1000 202"/>
     <path fill="url(#ridgeNear)" d="M0 248 Q190 224 385 244 T790 236 Q905 224 1000 240 V280 H0 Z"/>
 
     <!-- Foreground soaring swifts crossing the moon -->
-    <g class="near" fill="#091b22">
+    <g class="near" fill="#08181e">
       <use xlink:href="#swift" transform="translate(848 92) rotate(-13) scale(1.06)"/>
       <use xlink:href="#swift" transform="translate(918 118) rotate(10) scale(.54)"/>
       <use xlink:href="#swift" transform="translate(792 48) rotate(15) scale(.56)"/>
     </g>
+
+    <!-- Soft photographic vignette -->
+    <rect width="1000" height="280" fill="url(#vignette)"/>
 
     <!-- Corner metadata -->
     <g font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" fill="#9cc6ce" opacity="0.72" letter-spacing="1.2">
@@ -135,11 +195,11 @@
     <!-- Typography -->
     <g text-anchor="middle">
       <text x="500" y="109" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="600" fill="#f7f4eb" letter-spacing="0.5">Kunal Chaugule</text>
-      <line x1="425" y1="132" x2="575" y2="132" stroke="#c89f5c" stroke-width="1.2" opacity="0.85"/>
+      <line x1="425" y1="132" x2="575" y2="132" stroke="#c89f5c" stroke-width="1.2" opacity="0.88"/>
       <text x="500" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#d3e9ee" letter-spacing="2">COMPUTATIONAL IMAGING  ·  COMPUTER VISION  ·  GRAPHICS</text>
     </g>
 
-    <!-- Hairline frame -->
-    <rect x="0.5" y="0.5" width="999" height="279" rx="14" ry="14" fill="none" stroke="#8ab8c2" stroke-opacity="0.22"/>
+    <!-- Hairline border -->
+    <rect x="0.5" y="0.5" width="999" height="279" rx="14" ry="14" fill="none" stroke="#8ab8c2" stroke-opacity="0.24"/>
   </g>
 </svg>
