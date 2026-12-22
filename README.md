@@ -1,25 +1,14 @@
-<!-- =========================================================
-   KUNAL CHAUGULE — GITHUB PROFILE README
-   Computational Imaging • Computer Vision • Real-Time Graphics
-========================================================= -->
-
-<!-- ===================== HERO SECTION ===================== -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Kunal%20Chaugule&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Computational%20Imaging%20•%20Computer%20Vision%20•%20Real-Time%20Graphics&descAlignY=58" />
+  <img src="./flight.svg" width="100%" alt="Kunal Chaugule — Computational Imaging • Computer Vision • Real-Time Graphics" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=900&color=5DA9E9&center=true&vCenter=true&width=900&lines=Pixels+→+Geometry+→+Light+→+Interaction;Vision+is+reconstruction,+not+classification;Real-time+perception+under+constraints;Computer+Vision+|+Graphics+|+Signal+Processing" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&amp;size=18&amp;pause=900&amp;color=5DA9E9&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Pixels+%E2%86%92+Geometry+%E2%86%92+Light+%E2%86%92+Interaction;Vision+is+reconstruction%2C+not+classification;Real-time+perception+under+constraints;Computer+Vision+%7C+Graphics+%7C+Signal+Processing" alt="Pixels → Geometry → Light → Interaction" />
 </p>
-
->
-
-
 
 ---
 
-##  WHAT I BUILD
+## What I build
 
 ```text
 Images / Sensors
@@ -31,12 +20,8 @@ Light, Materials, Motion
 Real-Time Systems
         ↓
 Human Interaction
-
-
 ```
 
-</p>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kunal0230&label=Visitors&color=2c5364&style=for-the-badge" />
-</p
+  <img src="https://komarev.com/ghpvc/?username=kunal0230&amp;label=Visitors&amp;color=2c5364&amp;style=for-the-badge" alt="Profile visitors" />
+</p>
